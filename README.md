@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-# TheIcemanspin
+# TheIcemanspins
 
 Software engineer building AI-powered applications, developer tooling, and reliable systems.
 
